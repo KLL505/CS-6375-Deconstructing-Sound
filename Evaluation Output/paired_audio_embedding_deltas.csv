@@ -1,0 +1,61 @@
+task,metric,embedding_vs,queries_paired,mean_delta,artist_cluster_ci_95_low,artist_cluster_ci_95_high,direction
+Top-level genre,precision@25,rhythmic - full,7997,-0.16453169938727022,-0.18245016828947272,-0.14965079435710144,higher is better
+Top-level genre,recall@25,rhythmic - full,7997,-0.004118608812177518,-0.004537356895356283,-0.003753466632437499,higher is better
+Top-level genre,f1@25,rhythmic - full,7997,-0.008036056510942947,-0.008857642221237043,-0.007297680876183137,higher is better
+Top-level genre,ap@25,rhythmic - full,7997,-0.18561922785410334,-0.20674005733947984,-0.1684731336777539,higher is better
+Top-level genre,ndcg@25,rhythmic - full,7997,-0.16380821721088012,-0.17978338606046657,-0.149571380792664,higher is better
+Top-level genre,precision@25,harmonic - full,7997,-0.07588845817181443,-0.0844946512226102,-0.06780495946699258,higher is better
+Top-level genre,recall@25,harmonic - full,7997,-0.0019000048302118744,-0.0021010822003104156,-0.0016953418547529043,higher is better
+Top-level genre,f1@25,harmonic - full,7997,-0.00370719334617906,-0.004109425301062455,-0.00330335845450388,higher is better
+Top-level genre,ap@25,harmonic - full,7997,-0.08708423935327188,-0.0964454793143032,-0.07792770033855348,higher is better
+Top-level genre,ndcg@25,harmonic - full,7997,-0.07697812640594294,-0.0852320251902809,-0.06903425584279772,higher is better
+Top-level genre,precision@25,fused - full,7997,-0.03940477679129673,-0.04575495094382014,-0.03289860001353134,higher is better
+Top-level genre,recall@25,fused - full,7997,-0.0009864760245852555,-0.001161716347607656,-0.0008333597087088547,higher is better
+Top-level genre,f1@25,fused - full,7997,-0.0019247666081647675,-0.002252016035349914,-0.0016115218680179076,higher is better
+Top-level genre,ap@25,fused - full,7997,-0.05065330421492303,-0.0584931170509965,-0.043137686267989944,higher is better
+Top-level genre,ndcg@25,fused - full,7997,-0.03775899554246671,-0.04407988793319574,-0.03179454701229054,higher is better
+Top-level genre (artist-excluded),precision@25,rhythmic - full,7997,-0.15409278479429786,-0.16715037168423133,-0.1414144693126504,higher is better
+Top-level genre (artist-excluded),recall@25,rhythmic - full,7997,-0.003951779241372056,-0.004407405621725416,-0.003573272211222953,higher is better
+Top-level genre (artist-excluded),f1@25,rhythmic - full,7997,-0.007705332293241111,-0.008609970788754721,-0.0069644267596979045,higher is better
+Top-level genre (artist-excluded),ap@25,rhythmic - full,7997,-0.16537616978974665,-0.17857033906360648,-0.15239539784995343,higher is better
+Top-level genre (artist-excluded),ndcg@25,rhythmic - full,7997,-0.15106413675691777,-0.1667432322740449,-0.13727002773848987,higher is better
+Top-level genre (artist-excluded),precision@25,harmonic - full,7997,-0.06977116418656996,-0.07774948343398236,-0.06175260070750363,higher is better
+Top-level genre (artist-excluded),recall@25,harmonic - full,7997,-0.0017828695610485397,-0.0019872480657120496,-0.0015813442423899312,higher is better
+Top-level genre (artist-excluded),f1@25,harmonic - full,7997,-0.0034766987366782283,-0.0038559566011117058,-0.003072935919294561,higher is better
+Top-level genre (artist-excluded),ap@25,harmonic - full,7997,-0.07715986084091427,-0.08577053252018052,-0.0689711271256808,higher is better
+Top-level genre (artist-excluded),ndcg@25,harmonic - full,7997,-0.06997207861016334,-0.07784544823799894,-0.06138560785568981,higher is better
+Top-level genre (artist-excluded),precision@25,fused - full,7997,-0.04095035638364387,-0.04879391097673515,-0.034044029888319824,higher is better
+Top-level genre (artist-excluded),recall@25,fused - full,7997,-0.0010612904181553618,-0.0012879429535255205,-0.0008545680094346184,higher is better
+Top-level genre (artist-excluded),f1@25,fused - full,7997,-0.0020687100316786615,-0.002529366936371746,-0.0016795464670855739,higher is better
+Top-level genre (artist-excluded),ap@25,fused - full,7997,-0.050179553636539316,-0.05740024073083297,-0.0432616722205023,higher is better
+Top-level genre (artist-excluded),ndcg@25,fused - full,7997,-0.03974445058306636,-0.047619467400565905,-0.033050043321625186,higher is better
+Assigned FMA genres,mean_jaccard@25,rhythmic - full,7997,-0.10103544345195664,-0.11888571029074647,-0.08711157445450343,higher is better
+Assigned FMA genres,ndcg@25,rhythmic - full,7997,-0.11174060884878916,-0.12904259891881456,-0.09823268404033007,higher is better
+Assigned FMA genres,mean_jaccard@25,harmonic - full,7997,-0.05114310155651194,-0.06008229482716178,-0.04282888161500175,higher is better
+Assigned FMA genres,ndcg@25,harmonic - full,7997,-0.058395442610533005,-0.06692167720072556,-0.05073717837176379,higher is better
+Assigned FMA genres,mean_jaccard@25,fused - full,7997,-0.02453477840686148,-0.03083798222033465,-0.019307998584073623,higher is better
+Assigned FMA genres,ndcg@25,fused - full,7997,-0.02567340943078754,-0.03140256386462442,-0.020116545514075945,higher is better
+Hierarchical FMA genres,mean_jaccard@25,rhythmic - full,7997,-0.12089898564146567,-0.13760326078966945,-0.10697627244515232,higher is better
+Hierarchical FMA genres,ndcg@25,rhythmic - full,7997,-0.12556099403672938,-0.14160311347489626,-0.11226290456400963,higher is better
+Hierarchical FMA genres,mean_jaccard@25,harmonic - full,7997,-0.058751507616206275,-0.06735232008479082,-0.05075039454629614,higher is better
+Hierarchical FMA genres,ndcg@25,harmonic - full,7997,-0.06321126572636751,-0.07158804390083681,-0.05544876040223649,higher is better
+Hierarchical FMA genres,mean_jaccard@25,fused - full,7997,-0.029364460696526477,-0.03544157225940976,-0.0237184103843748,higher is better
+Hierarchical FMA genres,ndcg@25,fused - full,7997,-0.02933333217171331,-0.03520313789318382,-0.02370433827819636,higher is better
+FMA track tags (sparse),mean_jaccard@25,rhythmic - full,1361,-0.052457670479975085,-0.06808416687431745,-0.040178369319653795,higher is better
+FMA track tags (sparse),ndcg@25,rhythmic - full,1361,-0.1494933774428545,-0.1739545515580451,-0.12811432383612678,higher is better
+FMA track tags (sparse),mean_jaccard@25,harmonic - full,1361,-0.02075459144757698,-0.02701673620887789,-0.01512038188398919,higher is better
+FMA track tags (sparse),ndcg@25,harmonic - full,1361,-0.06314188261935587,-0.07666897341921607,-0.049762248826449376,higher is better
+FMA track tags (sparse),mean_jaccard@25,fused - full,1361,-0.015871300419274523,-0.022527611249324137,-0.010289312262644281,higher is better
+FMA track tags (sparse),ndcg@25,fused - full,1361,-0.03884998304195576,-0.051651785334926655,-0.026657598553990525,higher is better
+Echonest rhythm/mood features,mean_distance@25,rhythmic - full,1294,0.09750574919764823,0.08024699368511196,0.11413626240506844,lower is better
+Echonest rhythm/mood features,mean_distance@25,harmonic - full,1294,0.04883336228209652,0.0340592144123275,0.06419923965958775,lower is better
+Echonest rhythm/mood features,mean_distance@25,fused - full,1294,0.017658404156612878,0.008276609342454442,0.02663195951032138,lower is better
+FMA CENS chroma profile,mean_distance@25,rhythmic - full,7997,-0.00011215830558299,-0.0006603866676641699,0.0004949249724271789,lower is better
+FMA CENS chroma profile,mean_distance@25,harmonic - full,7997,-0.0005848787600049671,-0.0010578954834239492,-0.00011656251632435773,lower is better
+FMA CENS chroma profile,mean_distance@25,fused - full,7997,-0.0002063395795636058,-0.0005993389156633222,0.00017433067004850796,lower is better
+FMA tonnetz means,mean_distance@25,rhythmic - full,7997,0.006786289758773583,0.0004980729105084066,0.013344386195756069,lower is better
+FMA tonnetz means,mean_distance@25,harmonic - full,7997,-0.002428577914589304,-0.006621031859922224,0.001691952580118952,lower is better
+FMA tonnetz means,mean_distance@25,fused - full,7997,0.0007364625729514548,-0.0028592117261313477,0.0040427209116807045,lower is better
+FMA MFCC means,mean_distance@25,rhythmic - full,7997,0.06247311668767677,0.05683212568907066,0.06825394453653755,lower is better
+FMA MFCC means,mean_distance@25,harmonic - full,7997,0.04830486466061337,0.04434240926247875,0.05221582987981835,lower is better
+FMA MFCC means,mean_distance@25,fused - full,7997,0.001268835301609846,-0.0016358492365872836,0.004200348802551034,lower is better

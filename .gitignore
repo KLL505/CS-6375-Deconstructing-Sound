@@ -1,0 +1,6 @@
+data/
+docs/
+embeddings/
+.venv/
+separated_audio/
+models/

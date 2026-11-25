@@ -1,0 +1,649 @@
+prompt_id,task,concept_id,prompt,embedding_set,rank,track_id,title,artist,genre,similarity,metadata_relevant
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,full,1,133479,Edemov Sad,Fanny Kaplan,Rock,0.539584219455719,False
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,full,2,135372,Parasite,Lamprey,Rock,0.5357162952423096,False
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,full,3,027673,Marche pour la cérémonie turque,Bacalao,Electronic,0.52565598487854,True
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,full,1,064079,DREAM,Girlseeker,Pop,0.5442195534706116,False
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,full,2,069798,Wake Up Deaf To Sirens,Chris Cook,Experimental,0.5374544262886047,True
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,full,3,133977,Radioheart,Marcos H. Bolanos,Instrumental,0.5366582870483398,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,full,1,115262,Mace Mace,Niva,International,0.5612568855285645,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,full,2,006354,Daka Koz,The Sounds of Taraab,International,0.5540269613265991,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,full,3,001683,Mapenzi Matamu,The Sounds of Taraab,International,0.55234295129776,False
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,full,1,144933,Saturday,Maxwell Powers,Pop,0.49146729707717896,False
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,full,2,128443,a night lost,Mitchmatic,Hip-Hop,0.4873412251472473,True
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,full,3,138215,Freak of Nature (Time Out Dubb),C-Doc,Hip-Hop,0.4807069003582001,True
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,full,1,085973,Thin Veil,Seaven Teares,Folk,0.5784701704978943,False
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,full,2,032330,Happy Birthday to Your Mother,Plushgoolash,Pop,0.5501720905303955,False
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,full,3,131764,This Is The Night,Microscopes,Pop,0.541471540927887,False
+P0016,top_level_genre,genre:International,A song in the International genre.,full,1,007528,Game,Monk Turner,Pop,0.5368248820304871,False
+P0016,top_level_genre,genre:International,A song in the International genre.,full,2,108425,Use Me,cultureculture,Pop,0.5227203369140625,False
+P0016,top_level_genre,genre:International,A song in the International genre.,full,3,064567,The Best,Starring,Rock,0.5200437903404236,False
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,full,1,007528,Game,Monk Turner,Pop,0.5167290568351746,True
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,full,2,126404,Which Wine?,Shy Kids,Pop,0.5131416320800781,True
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,full,3,011264,My Fair Lady,David Byrne,Rock,0.4957868754863739,False
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,full,1,107799,Fallen So Far,Landskap,Rock,0.5654482841491699,True
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,full,2,137419,The Party,Monkey Mind,Rock,0.5465376973152161,True
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,full,3,057439,Patti's Town by Decade in Exile,Decade in Exile,Pop,0.5446999669075012,False
+P0025,tempo_low,tempo:low,A slow-tempo music track.,full,1,036333,Wedding,Delgarma,Folk,0.6265884637832642,False
+P0025,tempo_low,tempo:low,A slow-tempo music track.,full,2,122626,Cosmic Sound Waves Rule,A Ninja Slob Drew Me,Instrumental,0.5624697208404541,False
+P0025,tempo_low,tempo:low,A slow-tempo music track.,full,3,082507,Time Lines,Pete Lund,Folk,0.5562717318534851,False
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,full,1,026007,Can I Help U?,Comfort Fit,Hip-Hop,0.5412054061889648,False
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,full,2,098202,La Terre [Intro],Ezylohm_tek,Electronic,0.5207366347312927,False
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,full,3,115339,Whiteout,Little Glass Men,Electronic,0.5192243456840515,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,full,1,000853,Welsinsni Melodyi,Hutzl Ukranian Ensemble,International,0.5991658568382263,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,full,2,006373,Semseyemin Ucu Kare with Oud Solo by Haig Manoukian,Orkestra Keyif,International,0.5843873023986816,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,full,3,012508,Satie (First Gnossienne),Big Blood,Folk,0.5821927785873413,False
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,full,1,011768,The Itis Instrumental     {Black ELement},6th Sense,Hip-Hop,0.6368705034255981,True
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,full,2,036997,Abstract Concepts - What up in the streets,Black Ant,Hip-Hop,0.6128516793251038,False
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,full,3,024422,Boomerang,Black Ant,Hip-Hop,0.6054739952087402,True
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,full,1,011781,Love Lockdown Instrumental     {6th Sense},6th Sense,Hip-Hop,0.5688719749450684,False
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,full,2,026007,Can I Help U?,Comfort Fit,Hip-Hop,0.5112566947937012,False
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,full,3,000821,Sir,Hecuba,Pop,0.5047293901443481,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,full,1,005191,Say What You Feel,caUSE co-MOTION,Pop,0.5660825967788696,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,full,2,110980,Time Forward,Antethic,Rock,0.561005711555481,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,full,3,112318,Sky Guide,Cloudkicker,Rock,0.5492636561393738,False
+P0043,tempo_high,tempo:high,A fast-tempo music track.,full,1,107616,I Know His Blood,Vienna Ditto,Electronic,0.5021139979362488,False
+P0043,tempo_high,tempo:high,A fast-tempo music track.,full,2,071511,October Surprise [wiretap mix],Peter Swimm,Electronic,0.4952060580253601,True
+P0043,tempo_high,tempo:high,A fast-tempo music track.,full,3,055402,Total Decay,The Soft Moon,Rock,0.4810147285461426,False
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,full,1,040985,Chocolate Makes You Happy,Xiu Xiu,Rock,0.472917765378952,False
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,full,2,098203,A Message From Space,Ezylohm_tek,Electronic,0.462762713432312,False
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,full,3,040843,Sunshine,Fancy Mike,Electronic,0.45794355869293213,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,full,1,006342,Doulab Nahawand Murassaa,Zikrayat,International,0.5652891993522644,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,full,2,000853,Welsinsni Melodyi,Hutzl Ukranian Ensemble,International,0.5223230123519897,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,full,3,038778,"Gander in the Pratie Hole, Morrison's Jig, Drowsy Maggie",Sláinte,International,0.5089759230613708,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,full,1,026008,Planetary Picknick,Comfort Fit,Hip-Hop,0.5505625605583191,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,full,2,016880,Lampion,Pre,Hip-Hop,0.527245044708252,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,full,3,040845,Rouge,Raw Stiles,Electronic,0.52166348695755,False
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,full,1,012147,Capture Me Burning,The Slants,Pop,0.44412219524383545,False
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,full,2,087190,I Hear Trumpets,Eric & Magill,Pop,0.4320726990699768,False
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,full,3,107616,I Know His Blood,Vienna Ditto,Electronic,0.40933555364608765,False
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,full,1,030522,At Teh Disko,Trash80,Electronic,0.47483670711517334,False
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,full,2,016155,Nihilist,JJM,Pop,0.45773059129714966,False
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,full,3,047894,Palm Springs,Superhumanoids,Pop,0.45322784781455994,True
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,full,1,104086,The Best VPN So Far,Carsick Cars,Rock,0.5542485117912292,True
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,full,2,087361,Echo of Suggestion,Nisi Period,Rock,0.541070282459259,False
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,full,3,063043,"Dont Talk, Just Kiss",The Wedding Present,Rock,0.5106850862503052,True
+P0064,danceability_low,danceability:low,A track with low danceability.,full,1,030521,Missing You,Trash80,Electronic,0.5138353109359741,False
+P0064,danceability_low,danceability:low,A track with low danceability.,full,2,098203,A Message From Space,Ezylohm_tek,Electronic,0.5053685307502747,False
+P0064,danceability_low,danceability:low,A track with low danceability.,full,3,016155,Nihilist,JJM,Pop,0.4924634099006653,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,full,1,006354,Daka Koz,The Sounds of Taraab,International,0.5826218128204346,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,full,2,001683,Mapenzi Matamu,The Sounds of Taraab,International,0.5472694635391235,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,full,3,038775,"Kesh Jig, Leitrim Fancy",Sláinte,International,0.5441516637802124,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,full,1,016155,Nihilist,JJM,Pop,0.4945147633552551,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,full,2,030522,At Teh Disko,Trash80,Electronic,0.49385133385658264,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,full,3,030519,Icarus,Trash80,Electronic,0.47617000341415405,False
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,full,1,112318,Sky Guide,Cloudkicker,Rock,0.5636559724807739,True
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,full,2,104086,The Best VPN So Far,Carsick Cars,Rock,0.553187370300293,True
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,full,3,063043,"Dont Talk, Just Kiss",The Wedding Present,Rock,0.5344347953796387,True
+P0076,danceability_high,danceability:high,A highly danceable song.,full,1,030520,Robot Sneakers,Trash80,Electronic,0.5858789086341858,False
+P0076,danceability_high,danceability:high,A highly danceable song.,full,2,030522,At Teh Disko,Trash80,Electronic,0.5396261811256409,False
+P0076,danceability_high,danceability:high,A highly danceable song.,full,3,030521,Missing You,Trash80,Electronic,0.5137923955917358,False
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,full,1,040985,Chocolate Makes You Happy,Xiu Xiu,Rock,0.5094074606895447,False
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,full,2,030522,At Teh Disko,Trash80,Electronic,0.45769965648651123,False
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,full,3,030519,Icarus,Trash80,Electronic,0.4519946277141571,False
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,full,1,011786,4AM Instrumental     {Wildabeast},6th Sense,Hip-Hop,0.4597315192222595,True
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,full,2,030522,At Teh Disko,Trash80,Electronic,0.45425912737846375,False
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,full,3,040845,Rouge,Raw Stiles,Electronic,0.45256584882736206,False
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,full,1,016155,Nihilist,JJM,Pop,0.4849504828453064,True
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,full,2,030519,Icarus,Trash80,Electronic,0.45600324869155884,False
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,full,3,030522,At Teh Disko,Trash80,Electronic,0.4521941840648651,False
+P0088,energy_low,energy:low,A low-energy music track.,full,1,036333,Wedding,Delgarma,Folk,0.5594872832298279,False
+P0088,energy_low,energy:low,A low-energy music track.,full,2,122626,Cosmic Sound Waves Rule,A Ninja Slob Drew Me,Instrumental,0.5385503768920898,False
+P0088,energy_low,energy:low,A low-energy music track.,full,3,042376,My Always Mood,Broke For Free,Electronic,0.5048693418502808,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,full,1,000853,Welsinsni Melodyi,Hutzl Ukranian Ensemble,International,0.5432804822921753,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,full,2,006354,Daka Koz,The Sounds of Taraab,International,0.5385183095932007,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,full,3,006373,Semseyemin Ucu Kare with Oud Solo by Haig Manoukian,Orkestra Keyif,International,0.532340407371521,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,full,1,085955,Feels All Over,Pete Galub,Pop,0.4833383858203888,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,full,2,122624,We Are;,A Ninja Slob Drew Me,Instrumental,0.4802200198173523,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,full,3,047897,An Island,Superhumanoids,Pop,0.47960230708122253,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,full,1,077572,The Watchers,Evils That Never Came,Pop,0.5278633832931519,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,full,2,091205,Picture it all,Lorenzo's Music,Rock,0.5215977430343628,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,full,3,055718,Kopeika,et_,Rock,0.5114732980728149,False
+P0100,energy_high,energy:high,A high-energy music track.,full,1,040843,Sunshine,Fancy Mike,Electronic,0.49094855785369873,True
+P0100,energy_high,energy:high,A high-energy music track.,full,2,071511,October Surprise [wiretap mix],Peter Swimm,Electronic,0.47590357065200806,True
+P0100,energy_high,energy:high,A high-energy music track.,full,3,030520,Robot Sneakers,Trash80,Electronic,0.4685657024383545,True
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,full,1,030522,At Teh Disko,Trash80,Electronic,0.4597662687301636,True
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,full,2,110983,Morning Glory,Antethic,Rock,0.43387699127197266,False
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,full,3,030520,Robot Sneakers,Trash80,Electronic,0.43326714634895325,True
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,full,1,037416,Octo Gate,Church Of When The Shit Hits The Fan,Hip-Hop,0.5111758708953857,False
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,full,2,034167,WFMU Freestyle,Blitz The Ambassador,Hip-Hop,0.5088110566139221,False
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,full,3,011767,Let's Do It Instrumental     {6th Sense},6th Sense,Hip-Hop,0.5030426979064941,True
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,full,1,000256,Toggle,Black Elk,Rock,0.4581133723258972,False
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,full,2,058207,Hasta Abajo,Kellee Maize,Hip-Hop,0.45011764764785767,False
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,full,3,040986,Doubt,The Corin Tucker Band,Rock,0.44700926542282104,False
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,full,1,071372,Rock N Roll,Black Bones,Rock,0.5854179263114929,True
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,full,2,040986,Doubt,The Corin Tucker Band,Rock,0.5532902479171753,True
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,full,3,063043,"Dont Talk, Just Kiss",The Wedding Present,Rock,0.5461372137069702,True
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",full,1,022097,Over Me,The Gasoline Brothers,Pop,0.5171691179275513,False
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",full,2,000193,Here With You,Ed Askew,Folk,0.5129088163375854,True
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",full,3,000197,Piano 2,Ed Askew,Folk,0.5032476186752319,False
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,full,1,028553,Lullaby,_ghost,Electronic,0.5468757152557373,True
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,full,2,023016,While She Sleeps (Morning Edit),The Lights Galaxia,Electronic,0.47595661878585815,True
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,full,3,115339,Whiteout,Little Glass Men,Electronic,0.45373398065567017,True
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,full,1,038782,Wild Mountain Thyme,Sláinte,International,0.5074693560600281,False
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,full,2,010385,Curee,Big Blood,Folk,0.48662281036376953,True
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,full,3,036322,Sweet as a cat,Delgarma,Folk,0.46461018919944763,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,full,1,028553,Lullaby,_ghost,Electronic,0.49276983737945557,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,full,2,010385,Curee,Big Blood,Folk,0.45681512355804443,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,full,3,045521,Rivers,Plusplus,Folk,0.45069870352745056,False
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,full,1,012537,Maree Lunaire,Smoking After,Pop,0.5356943607330322,True
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,full,2,059876,Lovedropper,Boy Friend,Rock,0.5269787311553955,False
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,full,3,033216,Noi Doi (Silent Strike Remix),Alexandrina,Electronic,0.47497954964637756,False
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,full,1,110982,This Game Has No Name,Antethic,Rock,0.5577595233917236,True
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,full,2,045521,Rivers,Plusplus,Folk,0.49863848090171814,False
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,full,3,123821,...E Você Espera Por Tanto Tempo Que Já Não Lembra Mais o Porquê,E A Terra Nunca Me Pareceu Tão Distante,Rock,0.49258503317832947,True
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",full,1,000620,Arabesque,Ed Askew,Folk,0.5317060947418213,False
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",full,2,053937,B7 Suddenly Yr In My Heart,Scraps,Pop,0.5132482051849365,False
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",full,3,036643,Desperate Den of Snakes,Amil Byleckie,Pop,0.5102810263633728,False
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",full,1,030522,At Teh Disko,Trash80,Electronic,0.4944527745246887,False
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",full,2,036618,the deceptive time machine,Amil Byleckie,Pop,0.46287769079208374,False
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",full,3,036435,Please Mind the Dubstep,Bitbasic,Electronic,0.45814454555511475,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",full,1,038784,Julia Delaney,Sláinte,International,0.5682629346847534,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",full,2,038778,"Gander in the Pratie Hole, Morrison's Jig, Drowsy Maggie",Sláinte,International,0.5621992945671082,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",full,3,038781,"Denis Murphy's, John Ryan's",Sláinte,International,0.5582128763198853,False
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",full,1,029042,darix togni,Digi G'Alessio,Electronic,0.48668789863586426,False
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",full,2,011786,4AM Instrumental     {Wildabeast},6th Sense,Hip-Hop,0.47801685333251953,True
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",full,3,014541,Different,Opio,Hip-Hop,0.4774552583694458,True
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",full,1,001924,Calling For You,The Twin Atlas,Folk,0.4855484068393707,False
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",full,2,053937,B7 Suddenly Yr In My Heart,Scraps,Pop,0.479779452085495,False
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",full,3,048489,Ay Gyorushitse,Gogofski,International,0.47335517406463623,True
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",full,1,064006,Moi Samolety,Gosprom,Pop,0.4468013346195221,False
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",full,2,000256,Toggle,Black Elk,Rock,0.4361898899078369,False
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",full,3,115765,To Balagopalan Ganapathy,Zoliborz,Rock,0.435868501663208,False
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",full,1,104086,The Best VPN So Far,Carsick Cars,Rock,0.5364933609962463,False
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",full,2,110980,Time Forward,Antethic,Rock,0.5191869735717773,False
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",full,3,112318,Sky Guide,Cloudkicker,Rock,0.49584850668907166,False
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,full,1,098203,A Message From Space,Ezylohm_tek,Electronic,0.5048956871032715,True
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,full,2,036333,Wedding,Delgarma,Folk,0.5045922994613647,False
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,full,3,035184,U Fine,Garmisch,Pop,0.471938818693161,True
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,full,1,036333,Wedding,Delgarma,Folk,0.5320538282394409,False
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,full,2,042376,My Always Mood,Broke For Free,Electronic,0.5191440582275391,False
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,full,3,122624,We Are;,A Ninja Slob Drew Me,Instrumental,0.5120207071304321,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,full,1,043865,up north,This One,Hip-Hop,0.5640339255332947,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,full,2,031999,I Want a House,Twin Sister,Rock,0.5465491414070129,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,full,3,024422,Boomerang,Black Ant,Hip-Hop,0.5381096601486206,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,full,1,115765,To Balagopalan Ganapathy,Zoliborz,Rock,0.49521124362945557,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,full,2,067121,#3,A Banda de Joseph Tourton,Rock,0.45414531230926514,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,full,3,001924,Calling For You,The Twin Atlas,Folk,0.43692725896835327,False
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,full,1,067121,#3,A Banda de Joseph Tourton,Rock,0.5395179986953735,True
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,full,2,075903,D.E.S.,The Monitors,Rock,0.5092845559120178,True
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,full,3,045520,Sisters,Plusplus,Folk,0.5087641477584839,False
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,full,1,036333,Wedding,Delgarma,Folk,0.6255702376365662,True
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,full,2,054064,Russian Dance,Yair Yona,Folk,0.536838173866272,False
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,full,3,013191,Outside To Play,Emily In Love,Pop,0.5352941751480103,True
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,full,1,006373,Semseyemin Ucu Kare with Oud Solo by Haig Manoukian,Orkestra Keyif,International,0.5580660104751587,False
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,full,2,006354,Daka Koz,The Sounds of Taraab,International,0.5434526205062866,False
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,full,3,012514,Indang Pariman,Big Blood,Folk,0.5419299602508545,True
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,full,1,067016,Kodak Ghosts,Michael Chapman,Folk,0.5348268747329712,False
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,full,2,054064,Russian Dance,Yair Yona,Folk,0.534572958946228,False
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,full,3,054061,Kottke and the Orchids,Yair Yona,Folk,0.5293726921081543,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,full,1,054061,Kottke and the Orchids,Yair Yona,Folk,0.5333445072174072,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,full,2,010443,Beast (1 Beast),Big Blood,Folk,0.5311073064804077,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,full,3,054064,Russian Dance,Yair Yona,Folk,0.5306661128997803,False
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,full,1,009553,Morning Birds,Kristin Hersh,Rock,0.5020465850830078,False
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,full,2,014653,Bad Sign,Brad Sucks,Rock,0.4981999397277832,False
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,full,3,093716,Let Me Go,The Chapin Sisters,Folk,0.4976155757904053,False
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,full,1,036643,Desperate Den of Snakes,Amil Byleckie,Pop,0.5048800706863403,False
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,full,2,032330,Happy Birthday to Your Mother,Plushgoolash,Pop,0.5009189248085022,False
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,full,3,011504,A Friendly Noose,Big Blood,Folk,0.48564612865448,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,full,1,006469,Derya'da Deryaliklar,Orkestra Keyif,International,0.5908262133598328,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,full,2,006379,Matamu Choz,The Sounds of Taraab,International,0.5893814563751221,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,full,3,006354,Daka Koz,The Sounds of Taraab,International,0.5821734666824341,False
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,full,1,006802,Spanish Civil War Tribute,Watcha Clan,International,0.47616976499557495,False
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,full,2,019439,God Damn,Sleaze,Hip-Hop,0.4587957561016083,False
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,full,3,011773,05 Too Complex Instrumental     {6th Sense & The Kid Daytona}.mp3,6th Sense,Hip-Hop,0.45405519008636475,False
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,full,1,018159,Just Your Game,The Friendly Dimension,Folk,0.45482611656188965,False
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,full,2,010809,Pass That Joint,Lesbian Afternoon,Pop,0.4378155469894409,True
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,full,3,006802,Spanish Civil War Tribute,Watcha Clan,International,0.4353448152542114,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,full,1,012348,Fools With Tools,Koonda Holaa,Folk,0.49069300293922424,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,full,2,085957,Waiting,Pete Galub,Pop,0.48725467920303345,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,full,3,087194,Birthdays Are Important,Eric & Magill,Pop,0.4759252667427063,False
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,full,1,036333,Wedding,Delgarma,Folk,0.5793231129646301,True
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,full,2,041192,Storms That Breed,Weyes Blood,Folk,0.5331616401672363,True
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,full,3,123821,...E Você Espera Por Tanto Tempo Que Já Não Lembra Mais o Porquê,E A Terra Nunca Me Pareceu Tão Distante,Rock,0.5223187804222107,True
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,full,1,042376,My Always Mood,Broke For Free,Electronic,0.48967641592025757,False
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,full,2,110980,Time Forward,Antethic,Rock,0.47328752279281616,False
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,full,3,013474,Then,Black Era,Electronic,0.4494573771953583,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,full,1,000853,Welsinsni Melodyi,Hutzl Ukranian Ensemble,International,0.6004382371902466,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,full,2,006469,Derya'da Deryaliklar,Orkestra Keyif,International,0.5729681253433228,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,full,3,006354,Daka Koz,The Sounds of Taraab,International,0.563278317451477,False
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,full,1,110744,Textbook Response,The Impossebulls,Hip-Hop,0.5157433748245239,False
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,full,2,036988,Damn.,Black Ant,Hip-Hop,0.4914190173149109,True
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,full,3,024422,Boomerang,Black Ant,Hip-Hop,0.47940129041671753,True
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,full,1,000853,Welsinsni Melodyi,Hutzl Ukranian Ensemble,International,0.5265461206436157,True
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,full,2,004519,Golden,High Places,Electronic,0.5254775881767273,False
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,full,3,006379,Matamu Choz,The Sounds of Taraab,International,0.5164422988891602,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,full,1,110980,Time Forward,Antethic,Rock,0.5833768248558044,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,full,2,112318,Sky Guide,Cloudkicker,Rock,0.5429219007492065,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,full,3,040940,Maria (and) Could Not Call It Love (and) How Do You Sleep,The Sights,Rock,0.5265302658081055,False
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,rhythmic,1,055100,Womp,Alaclair Ensemble,Hip-Hop,0.4563445746898651,False
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,rhythmic,2,110262,Big Plans (J. Glaze Remix),Kellee Maize & J. Glaze Productions,Hip-Hop,0.4457467794418335,False
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,rhythmic,3,063804,Motivation,Lushlife,Hip-Hop,0.4406355619430542,False
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,rhythmic,1,073797,Girls On A Swing,Jan Grünfeld,Folk,0.5499398112297058,False
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,rhythmic,2,115011,"Squire Tuck - Funk In, Funk Out",Squire Tuck,Instrumental,0.5131916403770447,False
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,rhythmic,3,045521,Rivers,Plusplus,Folk,0.508150577545166,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,rhythmic,1,043698,Syrtos,MWE,International,0.48187726736068726,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,rhythmic,2,096166,Dancing Song,Sound: The Encounter,International,0.4669652581214905,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,rhythmic,3,134956,Kaytagi,"Turku, Nomads of the Silk Road",International,0.43849968910217285,False
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,rhythmic,1,011793,What You Talkin Bout Instrumental     {Mekka Don},6th Sense,Hip-Hop,0.4493367075920105,True
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,rhythmic,2,069563,Good Time,The NSJ Crew,Hip-Hop,0.4454476833343506,True
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,rhythmic,3,147886,Burns (Featuring Cable),Deadly Combo,Hip-Hop,0.4342888593673706,True
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,rhythmic,1,148208,Shellac,Josh Armistead,Folk,0.5311946868896484,False
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,rhythmic,2,146724,Tired (Live),Regenerated Headpiece,Hip-Hop,0.5096959471702576,False
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,rhythmic,3,066535,Baladora,Waylon Thornton,Rock,0.4857860803604126,False
+P0016,top_level_genre,genre:International,A song in the International genre.,rhythmic,1,146724,Tired (Live),Regenerated Headpiece,Hip-Hop,0.3810245394706726,False
+P0016,top_level_genre,genre:International,A song in the International genre.,rhythmic,2,129397,I'm So Glad,Jerry Harris,International,0.3773067593574524,True
+P0016,top_level_genre,genre:International,A song in the International genre.,rhythmic,3,004779,Secret Admirer,Half Japanese,Rock,0.3760119676589966,False
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,rhythmic,1,152261,Danse Macabre,Panda Dub,International,0.37457746267318726,False
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,rhythmic,2,075936,Trying to Understand,Tricky Diesel,Hip-Hop,0.34579023718833923,False
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,rhythmic,3,095910,Murder Rap,Suicidal Rap Orgy,Hip-Hop,0.321526437997818,False
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,rhythmic,1,088870,Methylchloroisothiazolinone (No Vocals),Josh Woodward,Folk,0.48402321338653564,False
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,rhythmic,2,083789,Шизофрения,Brutal Whiskers,Rock,0.4666134715080261,True
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,rhythmic,3,087154,My own God,Still Pluto,Rock,0.46395906805992126,True
+P0025,tempo_low,tempo:low,A slow-tempo music track.,rhythmic,1,082507,Time Lines,Pete Lund,Folk,0.50556480884552,False
+P0025,tempo_low,tempo:low,A slow-tempo music track.,rhythmic,2,013666,Seven Faces of Him,M.A.Z.C.A.,Rock,0.49345725774765015,False
+P0025,tempo_low,tempo:low,A slow-tempo music track.,rhythmic,3,029816,In The Fall,Future Islands,Electronic,0.4855576753616333,False
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,rhythmic,1,031043,The Professor's Lab,Christian Bjoerklund,Electronic,0.43163377046585083,True
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,rhythmic,2,047894,Palm Springs,Superhumanoids,Pop,0.412134051322937,False
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,rhythmic,3,011781,Love Lockdown Instrumental     {6th Sense},6th Sense,Hip-Hop,0.410362184047699,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,rhythmic,1,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.49274885654449463,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,rhythmic,2,116456,Canyon Breeze,Montana Skies,Folk,0.4913818836212158,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,rhythmic,3,006366,Taheya,Zikrayat,International,0.48715153336524963,False
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,rhythmic,1,010694,aint no thing,BOPD,Hip-Hop,0.6185811161994934,True
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,rhythmic,2,014365,Requiem for Stateway,Thaione Davis,Hip-Hop,0.5888776779174805,False
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,rhythmic,3,011769,Fallen Shadows Instrumental     {Viva La Hova},6th Sense,Hip-Hop,0.5879488587379456,False
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,rhythmic,1,013666,Seven Faces of Him,M.A.Z.C.A.,Rock,0.4992893934249878,False
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,rhythmic,2,047897,An Island,Superhumanoids,Pop,0.4959096908569336,False
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,rhythmic,3,026035,For You,Cvees,Hip-Hop,0.4782527983188629,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,rhythmic,1,013666,Seven Faces of Him,M.A.Z.C.A.,Rock,0.5995539426803589,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,rhythmic,2,041961,Chasmaeon,Ga'an,Rock,0.5610309839248657,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,rhythmic,3,001417,Guns of Thunder,Pierced Arrows,Rock,0.557343065738678,False
+P0043,tempo_high,tempo:high,A fast-tempo music track.,rhythmic,1,047894,Palm Springs,Superhumanoids,Pop,0.43279409408569336,True
+P0043,tempo_high,tempo:high,A fast-tempo music track.,rhythmic,2,056523,Sports Day,Kevin Bryce,Electronic,0.36975428462028503,False
+P0043,tempo_high,tempo:high,A fast-tempo music track.,rhythmic,3,023016,While She Sleeps (Morning Edit),The Lights Galaxia,Electronic,0.35992729663848877,False
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,rhythmic,1,047894,Palm Springs,Superhumanoids,Pop,0.3671819865703583,False
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,rhythmic,2,023016,While She Sleeps (Morning Edit),The Lights Galaxia,Electronic,0.3456318974494934,False
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,rhythmic,3,036435,Please Mind the Dubstep,Bitbasic,Electronic,0.3368046283721924,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,rhythmic,1,014583,Ride On A Chair Running,Ergo Phizmiz,Instrumental,0.3908543288707733,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,rhythmic,2,006366,Taheya,Zikrayat,International,0.3842710256576538,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,rhythmic,3,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.3519432842731476,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,rhythmic,1,016880,Lampion,Pre,Hip-Hop,0.5070815086364746,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,rhythmic,2,026008,Planetary Picknick,Comfort Fit,Hip-Hop,0.48188817501068115,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,rhythmic,3,011916,comedi humaine,WatFatMan,Hip-Hop,0.4778892397880554,True
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,rhythmic,1,047894,Palm Springs,Superhumanoids,Pop,0.28803664445877075,False
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,rhythmic,2,079605,Trolls in Dub,trollhead,Electronic,0.2862882614135742,False
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,rhythmic,3,042377,Night Owl,Broke For Free,Electronic,0.2784850001335144,False
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,rhythmic,1,016155,Nihilist,JJM,Pop,0.42396169900894165,False
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,rhythmic,2,047895,Malta,Superhumanoids,Pop,0.37541747093200684,True
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,rhythmic,3,047894,Palm Springs,Superhumanoids,Pop,0.37079232931137085,True
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,rhythmic,1,112315,Digital Lightning,Cloudkicker,Rock,0.4836573302745819,True
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,rhythmic,2,001417,Guns of Thunder,Pierced Arrows,Rock,0.46835994720458984,False
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,rhythmic,3,042044,NanowaR,NanowaR Of Steel,Rock,0.46123725175857544,True
+P0064,danceability_low,danceability:low,A track with low danceability.,rhythmic,1,058207,Hasta Abajo,Kellee Maize,Hip-Hop,0.5365645885467529,False
+P0064,danceability_low,danceability:low,A track with low danceability.,rhythmic,2,064007,Nevesta,Gosprom,Pop,0.5198918581008911,False
+P0064,danceability_low,danceability:low,A track with low danceability.,rhythmic,3,024431,5 Piece,Black Ant,Hip-Hop,0.5181335806846619,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,rhythmic,1,006366,Taheya,Zikrayat,International,0.4765204191207886,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,rhythmic,2,014583,Ride On A Chair Running,Ergo Phizmiz,Instrumental,0.4739643335342407,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,rhythmic,3,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.44062793254852295,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,rhythmic,1,016155,Nihilist,JJM,Pop,0.46820130944252014,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,rhythmic,2,030521,Missing You,Trash80,Electronic,0.44012704491615295,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,rhythmic,3,047895,Malta,Superhumanoids,Pop,0.4361041188240051,False
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,rhythmic,1,042044,NanowaR,NanowaR Of Steel,Rock,0.4898195266723633,True
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,rhythmic,2,035571,Dunebuggy,Marvelry Skimmer,Rock,0.48868292570114136,False
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,rhythmic,3,058221,Kick Back,Sick of Sarah,Rock,0.4881211519241333,False
+P0076,danceability_high,danceability:high,A highly danceable song.,rhythmic,1,047068,A Night Of Dizzy Spells,Eric Skiff,Electronic,0.3256177306175232,True
+P0076,danceability_high,danceability:high,A highly danceable song.,rhythmic,2,058207,Hasta Abajo,Kellee Maize,Hip-Hop,0.3255159258842468,False
+P0076,danceability_high,danceability:high,A highly danceable song.,rhythmic,3,038779,Carolan's Draught,Sláinte,International,0.3221089243888855,False
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,rhythmic,1,030522,At Teh Disko,Trash80,Electronic,0.3596240282058716,False
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,rhythmic,2,032438,Go! Go! Go!,You Kill My Brother,Electronic,0.3576415777206421,False
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,rhythmic,3,030519,Icarus,Trash80,Electronic,0.34514230489730835,False
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,rhythmic,1,011765,Just Fine Instrumental     {Wildabeast},6th Sense,Hip-Hop,0.47242796421051025,True
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,rhythmic,2,089846,Fly as Fuck feat. Isaiah Toothtaker (prod. by Young L),Not The 1s,Hip-Hop,0.45976483821868896,True
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,rhythmic,3,000822,Tom & Jerry,Hecuba,Pop,0.4588482975959778,False
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,rhythmic,1,075371,In Tune,Kellee Maize,Hip-Hop,0.4339657425880432,False
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,rhythmic,2,016155,Nihilist,JJM,Pop,0.4330230951309204,True
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,rhythmic,3,075403,Evolution (Remix),Kellee Maize,Hip-Hop,0.42042607069015503,False
+P0088,energy_low,energy:low,A low-energy music track.,rhythmic,1,113335,Like a Fish,Chtin Mara,Electronic,0.5507086515426636,False
+P0088,energy_low,energy:low,A low-energy music track.,rhythmic,2,012179,U Fine,Garmisch,Pop,0.5338119268417358,True
+P0088,energy_low,energy:low,A low-energy music track.,rhythmic,3,040843,Sunshine,Fancy Mike,Electronic,0.5286308526992798,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,rhythmic,1,014583,Ride On A Chair Running,Ergo Phizmiz,Instrumental,0.4882681369781494,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,rhythmic,2,087185,All Those I Know,Eric & Magill,Pop,0.45071107149124146,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,rhythmic,3,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.4494456648826599,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,rhythmic,1,107506,Operation Cast Lead,The United Sons of Toil,Rock,0.47300952672958374,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,rhythmic,2,047896,Mirrors,Superhumanoids,Pop,0.4642546772956848,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,rhythmic,3,039357,Waragine a ragine,Dubosmium,International,0.4458872079849243,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,rhythmic,1,044792,Spaceman,The Moot,Experimental,0.5076941847801208,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,rhythmic,2,046736,Out of Time,Palloc,Pop,0.4910205900669098,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,rhythmic,3,089847,Boostin feat. Waes One (prod. by Eric Steuer),Not The 1s,Hip-Hop,0.48685184121131897,False
+P0100,energy_high,energy:high,A high-energy music track.,rhythmic,1,047894,Palm Springs,Superhumanoids,Pop,0.4062235355377197,True
+P0100,energy_high,energy:high,A high-energy music track.,rhythmic,2,122626,Cosmic Sound Waves Rule,A Ninja Slob Drew Me,Instrumental,0.3441762328147888,False
+P0100,energy_high,energy:high,A high-energy music track.,rhythmic,3,058207,Hasta Abajo,Kellee Maize,Hip-Hop,0.3377976417541504,True
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,rhythmic,1,047894,Palm Springs,Superhumanoids,Pop,0.33777087926864624,False
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,rhythmic,2,040842,Death Proof,Fancy Mike,Electronic,0.3166009485721588,False
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,rhythmic,3,079605,Trolls in Dub,trollhead,Electronic,0.2961156368255615,False
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,rhythmic,1,014391,Freeze,Clan Destined,Hip-Hop,0.48084911704063416,False
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,rhythmic,2,011765,Just Fine Instrumental     {Wildabeast},6th Sense,Hip-Hop,0.471188485622406,False
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,rhythmic,3,075746,Age of Feminine,Kellee Maize,Hip-Hop,0.46912986040115356,True
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,rhythmic,1,016155,Nihilist,JJM,Pop,0.35737764835357666,False
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,rhythmic,2,089847,Boostin feat. Waes One (prod. by Eric Steuer),Not The 1s,Hip-Hop,0.35122090578079224,False
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,rhythmic,3,023172,Octopussy,Juanitos,Rock,0.330119788646698,False
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,rhythmic,1,112315,Digital Lightning,Cloudkicker,Rock,0.4375978112220764,True
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,rhythmic,2,058221,Kick Back,Sick of Sarah,Rock,0.43531835079193115,True
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,rhythmic,3,001417,Guns of Thunder,Pierced Arrows,Rock,0.38176172971725464,False
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",rhythmic,1,013197,Different Day,First,Pop,0.4301559329032898,True
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",rhythmic,2,011200,Berlin Lights (Finistere),March Rosetta,Pop,0.4091061055660248,False
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",rhythmic,3,045521,Rivers,Plusplus,Folk,0.3980303108692169,False
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,rhythmic,1,029816,In The Fall,Future Islands,Electronic,0.39006778597831726,True
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,rhythmic,2,029526,Blast Off!,8bit Betty,Electronic,0.36647850275039673,False
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,rhythmic,3,013666,Seven Faces of Him,M.A.Z.C.A.,Rock,0.3494586646556854,False
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,rhythmic,1,116456,Canyon Breeze,Montana Skies,Folk,0.34446585178375244,False
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,rhythmic,2,029526,Blast Off!,8bit Betty,Electronic,0.34318453073501587,False
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,rhythmic,3,000140,Queen Of The Wires,Alec K. Redfearn & the Eyesores,Folk,0.3119705617427826,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,rhythmic,1,029526,Blast Off!,8bit Betty,Electronic,0.47079622745513916,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,rhythmic,2,003266,Land,Ai Aso,Folk,0.41521328687667847,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,rhythmic,3,116456,Canyon Breeze,Montana Skies,Folk,0.4151175320148468,False
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,rhythmic,1,046842,I Can't Without You,Monk Turner,Pop,0.3581535220146179,True
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,rhythmic,2,029816,In The Fall,Future Islands,Electronic,0.3347907066345215,False
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,rhythmic,3,059876,Lovedropper,Boy Friend,Rock,0.33408498764038086,False
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,rhythmic,1,013666,Seven Faces of Him,M.A.Z.C.A.,Rock,0.4381929636001587,True
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,rhythmic,2,110982,This Game Has No Name,Antethic,Rock,0.4351189136505127,True
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,rhythmic,3,108297,Battles,Celebration,Rock,0.42437976598739624,False
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",rhythmic,1,011200,Berlin Lights (Finistere),March Rosetta,Pop,0.4253876507282257,False
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",rhythmic,2,016340,Barefoot Girl/ Pebble Road,Twizzle,Pop,0.3973351716995239,True
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",rhythmic,3,036615,Owl be yours,Amil Byleckie,Pop,0.3909796476364136,False
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",rhythmic,1,047068,A Night Of Dizzy Spells,Eric Skiff,Electronic,0.34853512048721313,True
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",rhythmic,2,115392,Z,505,Electronic,0.3108058571815491,True
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",rhythmic,3,040842,Death Proof,Fancy Mike,Electronic,0.29484668374061584,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",rhythmic,1,016340,Barefoot Girl/ Pebble Road,Twizzle,Pop,0.36098191142082214,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",rhythmic,2,006366,Taheya,Zikrayat,International,0.3488942086696625,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",rhythmic,3,006379,Matamu Choz,The Sounds of Taraab,International,0.345165878534317,False
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",rhythmic,1,016880,Lampion,Pre,Hip-Hop,0.43344825506210327,False
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",rhythmic,2,010694,aint no thing,BOPD,Hip-Hop,0.41684281826019287,False
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",rhythmic,3,075376,Nakturnal,Kellee Maize,Hip-Hop,0.40923112630844116,False
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",rhythmic,1,004782,Thing With a Hook,Half Japanese,Rock,0.3551068902015686,False
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",rhythmic,2,085426,Watch Her Fly,Orange Peels,Pop,0.32266125082969666,False
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",rhythmic,3,085420,The Words Don't Work,Orange Peels,Pop,0.3164694309234619,False
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",rhythmic,1,016155,Nihilist,JJM,Pop,0.3500613570213318,True
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",rhythmic,2,001666,She Fell Through the Trees,Softboiled Eggies,Pop,0.34288424253463745,False
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",rhythmic,3,011268,Fake French,Le Tigre,Rock,0.33723652362823486,False
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",rhythmic,1,112315,Digital Lightning,Cloudkicker,Rock,0.42446833848953247,False
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",rhythmic,2,121591,Everybody Knows,Kurt Baker,Pop,0.4198165535926819,False
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",rhythmic,3,001417,Guns of Thunder,Pierced Arrows,Rock,0.4180487096309662,False
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,rhythmic,1,040843,Sunshine,Fancy Mike,Electronic,0.470684289932251,True
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,rhythmic,2,014344,Ecclesia,Ambienteer,Electronic,0.468667596578598,True
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,rhythmic,3,067016,Kodak Ghosts,Michael Chapman,Folk,0.4602673649787903,True
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,rhythmic,1,047894,Palm Springs,Superhumanoids,Pop,0.45510488748550415,False
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,rhythmic,2,036333,Wedding,Delgarma,Folk,0.44406795501708984,False
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,rhythmic,3,108297,Battles,Celebration,Rock,0.4283190071582794,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,rhythmic,1,016880,Lampion,Pre,Hip-Hop,0.6057808995246887,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,rhythmic,2,029037,raw instrumental pt.1,Digi G'Alessio,Electronic,0.5581729412078857,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,rhythmic,3,110756,Mediaocrity,The Impossebulls,Hip-Hop,0.5489398837089539,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,rhythmic,1,016163,11:11,Christopher Joel,Pop,0.4548807144165039,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,rhythmic,2,042048,Fractals,Pinkle,Pop,0.45088624954223633,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,rhythmic,3,115762,Poincare Conjecture,Zoliborz,Rock,0.446785569190979,False
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,rhythmic,1,036615,Owl be yours,Amil Byleckie,Pop,0.5159066915512085,False
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,rhythmic,2,016163,11:11,Christopher Joel,Pop,0.5097097754478455,False
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,rhythmic,3,032081,Miss Two Knives,Single Bullet Theory,Rock,0.5074413418769836,False
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,rhythmic,1,081782,Love Sprouts,Podington Bear,Instrumental,0.5287209749221802,False
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,rhythmic,2,116456,Canyon Breeze,Montana Skies,Folk,0.5243353843688965,False
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,rhythmic,3,036322,Sweet as a cat,Delgarma,Folk,0.4960850477218628,False
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,rhythmic,1,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.41763946413993835,False
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,rhythmic,2,014583,Ride On A Chair Running,Ergo Phizmiz,Instrumental,0.41533493995666504,False
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,rhythmic,3,006366,Taheya,Zikrayat,International,0.4092610478401184,False
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,rhythmic,1,116456,Canyon Breeze,Montana Skies,Folk,0.4360830783843994,False
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,rhythmic,2,036322,Sweet as a cat,Delgarma,Folk,0.4284413456916809,False
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,rhythmic,3,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.41025659441947937,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,rhythmic,1,000140,Queen Of The Wires,Alec K. Redfearn & the Eyesores,Folk,0.37627291679382324,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,rhythmic,2,116456,Canyon Breeze,Montana Skies,Folk,0.37129324674606323,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,rhythmic,3,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.36313730478286743,True
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,rhythmic,1,013666,Seven Faces of Him,M.A.Z.C.A.,Rock,0.41211211681365967,False
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,rhythmic,2,046736,Out of Time,Palloc,Pop,0.41049426794052124,False
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,rhythmic,3,016163,11:11,Christopher Joel,Pop,0.3934624493122101,False
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,rhythmic,1,012551,I Don't Want To Live On The Moon,Georgia,Pop,0.4941021502017975,False
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,rhythmic,2,032329,Elephant Juice,Plushgoolash,Pop,0.4715942144393921,False
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,rhythmic,3,040230,Lay Your Head On The Rails (& Comeback),Big Blood,Folk,0.46723246574401855,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,rhythmic,1,006379,Matamu Choz,The Sounds of Taraab,International,0.3757004737854004,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,rhythmic,2,001082,Nam Nhi-tu,M. Nguyen Van Minh-Con,International,0.3694159686565399,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,rhythmic,3,006389,Kwala Ulala Huez,The Sounds of Taraab,International,0.33403468132019043,False
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,rhythmic,1,043868,ididntknow,Akathasquid,Hip-Hop,0.5058633089065552,False
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,rhythmic,2,004779,Secret Admirer,Half Japanese,Rock,0.4997680187225342,False
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,rhythmic,3,095912,blood fart,Suicidal Rap Orgy,Hip-Hop,0.496553510427475,True
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,rhythmic,1,010807,Three Owls Teahaus,Lesbian Afternoon,Pop,0.37463799118995667,False
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,rhythmic,2,095912,blood fart,Suicidal Rap Orgy,Hip-Hop,0.3742971420288086,False
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,rhythmic,3,107613,Ugly,Vienna Ditto,Electronic,0.358265221118927,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,rhythmic,1,044798,Lighten Up Now,"Miller, Schletty, Thomas, and Gómez",Experimental,0.4349028468132019,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,rhythmic,2,013566,New Pirates (featuring DJ HDL),Sun Zoo,Hip-Hop,0.4094134569168091,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,rhythmic,3,037859,In The Hall Of The Mountain King,The Itchy Creeps,Rock,0.4042891263961792,False
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,rhythmic,1,013666,Seven Faces of Him,M.A.Z.C.A.,Rock,0.5304902791976929,False
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,rhythmic,2,108297,Battles,Celebration,Rock,0.5302758812904358,False
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,rhythmic,3,018611,"I Love You, I'm Sorry",Kraus,Rock,0.5181488394737244,True
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,rhythmic,1,027805,Both Eyes Closed (ft. Panu Moon),State Shirt,Pop,0.4634397625923157,False
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,rhythmic,2,049817,New Brigade,Ice Age,Rock,0.46231043338775635,False
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,rhythmic,3,002097,My Sweet Miasma,Hall Of Fame,Folk,0.46074795722961426,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,rhythmic,1,006366,Taheya,Zikrayat,International,0.47601747512817383,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,rhythmic,2,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.45115065574645996,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,rhythmic,3,006379,Matamu Choz,The Sounds of Taraab,International,0.44971203804016113,False
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,rhythmic,1,006611,Escape Tune,Height With Friends,Hip-Hop,0.5602207183837891,False
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,rhythmic,2,016880,Lampion,Pre,Hip-Hop,0.5558834075927734,False
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,rhythmic,3,084291,I Like It Small,Mudhoney,Rock,0.5383771061897278,False
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,rhythmic,1,001082,Nam Nhi-tu,M. Nguyen Van Minh-Con,International,0.3720066249370575,False
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,rhythmic,2,006366,Taheya,Zikrayat,International,0.36455854773521423,False
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,rhythmic,3,006379,Matamu Choz,The Sounds of Taraab,International,0.35089918971061707,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,rhythmic,1,013666,Seven Faces of Him,M.A.Z.C.A.,Rock,0.4826393127441406,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,rhythmic,2,058221,Kick Back,Sick of Sarah,Rock,0.48237502574920654,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,rhythmic,3,112315,Digital Lightning,Cloudkicker,Rock,0.48193129897117615,False
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,harmonic,1,088959,Dead Bodies,TIGERBERRY,Rock,0.5489448308944702,False
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,harmonic,2,026643,07,Flowerheads,Rock,0.5418694615364075,False
+P0001,top_level_genre,genre:Electronic,A song in the Electronic genre.,harmonic,3,118279,crucial,springtide,Rock,0.527446985244751,False
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,harmonic,1,026298,"Slow Down, Joe",Karl Blau,Pop,0.5350568890571594,False
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,harmonic,2,079990,Pursuit Through Grouse Canyon,Hudson,Folk,0.5210851430892944,False
+P0004,top_level_genre,genre:Experimental,A song in the Experimental genre.,harmonic,3,055717,The agency of missing hearts,et_,Rock,0.5145972967147827,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,harmonic,1,115268,Salzi Ronya/Snoshti Sum Libe,Niva,International,0.5703905820846558,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,harmonic,2,059695,Coplas de Purím,Judith Cohen,International,0.5513796806335449,False
+P0007,top_level_genre,genre:Folk,A song in the Folk genre.,harmonic,3,006459,Ma Alli Wu Ultillu,Zikrayat,International,0.5346392393112183,False
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,harmonic,1,055124,Le roé,Alaclair Ensemble,Hip-Hop,0.4743456244468689,True
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,harmonic,2,056686,New World Order - Part I (vocals: Revolushan),Corty,International,0.4495562016963959,False
+P0010,top_level_genre,genre:Hip-Hop,A song in the Hip-Hop genre.,harmonic,3,061160,Domino's,Alaclair Ensemble,Hip-Hop,0.44661954045295715,True
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,harmonic,1,148288,Deep Down Inc.,LoveyDove,Pop,0.5238209962844849,False
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,harmonic,2,075866,23. Guitars,Jonah Rapino,Folk,0.5212804079055786,False
+P0013,top_level_genre,genre:Instrumental,A song in the Instrumental genre.,harmonic,3,117884,Green Skull,Connections,Rock,0.5205706357955933,False
+P0016,top_level_genre,genre:International,A song in the International genre.,harmonic,1,113808,Next Life,The Copycuts,Pop,0.4522290825843811,False
+P0016,top_level_genre,genre:International,A song in the International genre.,harmonic,2,055291,Marks,The Kyoto Connection,Pop,0.4284270405769348,False
+P0016,top_level_genre,genre:International,A song in the International genre.,harmonic,3,027805,Both Eyes Closed (ft. Panu Moon),State Shirt,Pop,0.40622586011886597,False
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,harmonic,1,071240,One Take (Intro),Dengaz,Hip-Hop,0.4154856204986572,False
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,harmonic,2,001663,So High,Softboiled Eggies,Pop,0.4035888910293579,True
+P0019,top_level_genre,genre:Pop,A song in the Pop genre.,harmonic,3,088854,Methylchloroisothiazolinone,Josh Woodward,Folk,0.39966171979904175,False
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,harmonic,1,046855,Turkey Time,Monk Turner,Pop,0.5176818370819092,False
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,harmonic,2,137424,Loser,Monkey Mind,Rock,0.4824717044830322,True
+P0022,top_level_genre,genre:Rock,A song in the Rock genre.,harmonic,3,127297,The Pursuit of Unintentional Humor,"Oh Yeah, the Future",Pop,0.46705085039138794,False
+P0025,tempo_low,tempo:low,A slow-tempo music track.,harmonic,1,045515,Broken boiler,Plusplus,Folk,0.5106090307235718,False
+P0025,tempo_low,tempo:low,A slow-tempo music track.,harmonic,2,122631,Miu,A Ninja Slob Drew Me,Instrumental,0.4865628182888031,False
+P0025,tempo_low,tempo:low,A slow-tempo music track.,harmonic,3,012488,Moon Perfume,Big Blood,Folk,0.47721874713897705,False
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,harmonic,1,098202,La Terre [Intro],Ezylohm_tek,Electronic,0.45274388790130615,False
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,harmonic,2,055709,11,et_,Rock,0.4428603947162628,False
+P0028,genre_plus_tempo_low,genre:Electronic|tempo:low,Slow-tempo music in the Electronic style.,harmonic,3,055718,Kopeika,et_,Rock,0.42604732513427734,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,harmonic,1,006372,track 03,Scott Wilson & Efendi,International,0.5463489294052124,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,harmonic,2,006385,track 05,Scott Wilson & Efendi,International,0.5413002371788025,False
+P0031,genre_plus_tempo_low,genre:Folk|tempo:low,Slow-tempo music in the Folk style.,harmonic,3,014584,Dream Garden,Ergo Phizmiz,Instrumental,0.5322948694229126,False
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,harmonic,1,022296,Je Suis Le Peuple Sans Visage Featuring Arnaud Michniak,DJ /rupture,Hip-Hop,0.4146772027015686,True
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,harmonic,2,014538,Infrared Beams,Opio,Hip-Hop,0.37979644536972046,False
+P0034,genre_plus_tempo_low,genre:Hip-Hop|tempo:low,Slow-tempo music in the Hip-Hop style.,harmonic,3,042138,Capture My Soul,Colin Shaddick & Roger Nicholls,Experimental,0.3623521327972412,False
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,harmonic,1,012530,Stalker,You Are My Everything,Pop,0.39500629901885986,False
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,harmonic,2,011788,"2-0-0-9 Instrumental     {The Kid Daytona, 6th Sense, Outasight, Harlem's Cash}",6th Sense,Hip-Hop,0.3825463652610779,False
+P0037,genre_plus_tempo_low,genre:Pop|tempo:low,Slow-tempo music in the Pop style.,harmonic,3,014576,Funeral March For A Marionette,Ergo Phizmiz,Instrumental,0.3698660135269165,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,harmonic,1,028802,Eating Babies,Grave Babies,Pop,0.4533345103263855,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,harmonic,2,050447,Beluga,Milk Music,Rock,0.40995603799819946,False
+P0040,genre_plus_tempo_low,genre:Rock|tempo:low,Slow-tempo music in the Rock style.,harmonic,3,023172,Octopussy,Juanitos,Rock,0.4095790982246399,False
+P0043,tempo_high,tempo:high,A fast-tempo music track.,harmonic,1,026639,03,Flowerheads,Rock,0.3999371826648712,False
+P0043,tempo_high,tempo:high,A fast-tempo music track.,harmonic,2,055715,Chain splendour 2,et_,Rock,0.3976746201515198,False
+P0043,tempo_high,tempo:high,A fast-tempo music track.,harmonic,3,051785,Yellow Dust,Rolemusic,Electronic,0.39416152238845825,True
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,harmonic,1,033221,Belladonna,Suie Paparude,Electronic,0.42055267095565796,False
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,harmonic,2,042373,Mell's Parade,Broke For Free,Electronic,0.39808911085128784,False
+P0046,genre_plus_tempo_high,genre:Electronic|tempo:high,Fast-tempo music in the Electronic style.,harmonic,3,064009,Nevesta (Flayve Remix),Gosprom,Pop,0.39613470435142517,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,harmonic,1,038775,"Kesh Jig, Leitrim Fancy",Sláinte,International,0.50650954246521,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,harmonic,2,001685,Eni Wana Damu,The Sounds of Taraab,International,0.49787819385528564,False
+P0049,genre_plus_tempo_high,genre:Folk|tempo:high,Fast-tempo music in the Folk style.,harmonic,3,017635,Signolu,Jalikebba Kuyateh and the Toubabs,International,0.48947709798812866,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,harmonic,1,013566,New Pirates (featuring DJ HDL),Sun Zoo,Hip-Hop,0.3564901649951935,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,harmonic,2,051785,Yellow Dust,Rolemusic,Electronic,0.3417145609855652,False
+P0052,genre_plus_tempo_high,genre:Hip-Hop|tempo:high,Fast-tempo music in the Hip-Hop style.,harmonic,3,058212,Guerrilla Music,Elemint,Hip-Hop,0.3327155113220215,False
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,harmonic,1,036618,the deceptive time machine,Amil Byleckie,Pop,0.3077241778373718,False
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,harmonic,2,124180,No Doubt,Jelsonic,Instrumental,0.2948065996170044,False
+P0055,genre_plus_tempo_high,genre:International|tempo:high,Fast-tempo music in the International style.,harmonic,3,033203,African Era,Maryos,Electronic,0.29268884658813477,False
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,harmonic,1,051785,Yellow Dust,Rolemusic,Electronic,0.35066962242126465,False
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,harmonic,2,046733,Hands In,KASHKA,Pop,0.3290729522705078,True
+P0058,genre_plus_tempo_high,genre:Pop|tempo:high,Fast-tempo music in the Pop style.,harmonic,3,086680,Rear View Window,Krowne,Hip-Hop,0.3230820298194885,False
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,harmonic,1,124185,Wrecking Ball Surprise,Bloodgod,Rock,0.4677865505218506,False
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,harmonic,2,107506,Operation Cast Lead,The United Sons of Toil,Rock,0.4169684052467346,False
+P0061,genre_plus_tempo_high,genre:Rock|tempo:high,Fast-tempo music in the Rock style.,harmonic,3,028802,Eating Babies,Grave Babies,Pop,0.3996954560279846,False
+P0064,danceability_low,danceability:low,A track with low danceability.,harmonic,1,042018,La boite a track (Spain),Electronischebasisgeluide,Electronic,0.4433338940143585,False
+P0064,danceability_low,danceability:low,A track with low danceability.,harmonic,2,040843,Sunshine,Fancy Mike,Electronic,0.4381880760192871,False
+P0064,danceability_low,danceability:low,A track with low danceability.,harmonic,3,030520,Robot Sneakers,Trash80,Electronic,0.4230566620826721,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,harmonic,1,038775,"Kesh Jig, Leitrim Fancy",Sláinte,International,0.5413477420806885,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,harmonic,2,006380,track 04,Scott Wilson & Efendi,International,0.5371183156967163,False
+P0067,genre_plus_danceability_low,genre:Folk|danceability:low,Music in the Folk style with little danceability.,harmonic,3,017635,Signolu,Jalikebba Kuyateh and the Toubabs,International,0.5318136811256409,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,harmonic,1,030520,Robot Sneakers,Trash80,Electronic,0.36437076330184937,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,harmonic,2,030522,At Teh Disko,Trash80,Electronic,0.3616122305393219,False
+P0070,genre_plus_danceability_low,genre:Pop|danceability:low,Music in the Pop style with little danceability.,harmonic,3,001924,Calling For You,The Twin Atlas,Folk,0.34882107377052307,False
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,harmonic,1,046855,Turkey Time,Monk Turner,Pop,0.4780832529067993,False
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,harmonic,2,107506,Operation Cast Lead,The United Sons of Toil,Rock,0.43526968359947205,True
+P0073,genre_plus_danceability_low,genre:Rock|danceability:low,Music in the Rock style with little danceability.,harmonic,3,001924,Calling For You,The Twin Atlas,Folk,0.4340038299560547,False
+P0076,danceability_high,danceability:high,A highly danceable song.,harmonic,1,032437,Healing,Big Bang Boom,Electronic,0.4741932153701782,False
+P0076,danceability_high,danceability:high,A highly danceable song.,harmonic,2,045101,Straw Fields,Rolemusic,Electronic,0.4714237451553345,True
+P0076,danceability_high,danceability:high,A highly danceable song.,harmonic,3,053937,B7 Suddenly Yr In My Heart,Scraps,Pop,0.45870286226272583,True
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,harmonic,1,033221,Belladonna,Suie Paparude,Electronic,0.4424726963043213,False
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,harmonic,2,042373,Mell's Parade,Broke For Free,Electronic,0.4387360215187073,True
+P0079,genre_plus_danceability_high,genre:Electronic|danceability:high,Danceable music in the Electronic style.,harmonic,3,123002,You Are Truth,Anima,Electronic,0.4228978753089905,False
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,harmonic,1,075389,City of Champions,Kellee Maize,Hip-Hop,0.33781933784484863,False
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,harmonic,2,026016,She Knows Me Now (re-edit),Comfort Fit,Hip-Hop,0.3315569758415222,False
+P0082,genre_plus_danceability_high,genre:Hip-Hop|danceability:high,Danceable music in the Hip-Hop style.,harmonic,3,013747,Must Be a Hit,Laws,Hip-Hop,0.331209659576416,False
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,harmonic,1,087186,You Make It So Good,Eric & Magill,Pop,0.3669280409812927,False
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,harmonic,2,030522,At Teh Disko,Trash80,Electronic,0.35847073793411255,False
+P0085,genre_plus_danceability_high,genre:Pop|danceability:high,Danceable music in the Pop style.,harmonic,3,064009,Nevesta (Flayve Remix),Gosprom,Pop,0.35639965534210205,False
+P0088,energy_low,energy:low,A low-energy music track.,harmonic,1,040843,Sunshine,Fancy Mike,Electronic,0.4199608564376831,False
+P0088,energy_low,energy:low,A low-energy music track.,harmonic,2,048369,One Enemy Among Twenty-Five Million Friends,Cloudkicker,Rock,0.4030628204345703,False
+P0088,energy_low,energy:low,A low-energy music track.,harmonic,3,112316,Hassan,Cloudkicker,Rock,0.39155489206314087,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,harmonic,1,038775,"Kesh Jig, Leitrim Fancy",Sláinte,International,0.5081998705863953,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,harmonic,2,006385,track 05,Scott Wilson & Efendi,International,0.5031776428222656,False
+P0091,genre_plus_energy_low,genre:Folk|energy:low,Low-energy music in the Folk style.,harmonic,3,001686,Rufiji,The Sounds of Taraab,International,0.49143272638320923,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,harmonic,1,027805,Both Eyes Closed (ft. Panu Moon),State Shirt,Pop,0.36681628227233887,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,harmonic,2,108962,Unquietness,The Mystery Artist,Rock,0.34354469180107117,False
+P0094,genre_plus_energy_low,genre:International|energy:low,Low-energy music in the International style.,harmonic,3,011504,A Friendly Noose,Big Blood,Folk,0.32378727197647095,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,harmonic,1,046855,Turkey Time,Monk Turner,Pop,0.36523187160491943,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,harmonic,2,069781,Secret Wave,Home Blitz,Rock,0.35656940937042236,False
+P0097,genre_plus_energy_low,genre:Pop|energy:low,Low-energy music in the Pop style.,harmonic,3,091205,Picture it all,Lorenzo's Music,Rock,0.3519894480705261,False
+P0100,energy_high,energy:high,A high-energy music track.,harmonic,1,055715,Chain splendour 2,et_,Rock,0.4105643033981323,False
+P0100,energy_high,energy:high,A high-energy music track.,harmonic,2,112316,Hassan,Cloudkicker,Rock,0.40322816371917725,True
+P0100,energy_high,energy:high,A high-energy music track.,harmonic,3,110983,Morning Glory,Antethic,Rock,0.4005506932735443,False
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,harmonic,1,110983,Morning Glory,Antethic,Rock,0.4249700605869293,False
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,harmonic,2,086680,Rear View Window,Krowne,Hip-Hop,0.406299352645874,False
+P0103,genre_plus_energy_high,genre:Electronic|energy:high,High-energy music in the Electronic style.,harmonic,3,123002,You Are Truth,Anima,Electronic,0.3974689245223999,False
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,harmonic,1,058212,Guerrilla Music,Elemint,Hip-Hop,0.44843029975891113,True
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,harmonic,2,013747,Must Be a Hit,Laws,Hip-Hop,0.41524606943130493,True
+P0106,genre_plus_energy_high,genre:Hip-Hop|energy:high,High-energy music in the Hip-Hop style.,harmonic,3,013566,New Pirates (featuring DJ HDL),Sun Zoo,Hip-Hop,0.4114750027656555,False
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,harmonic,1,004685,Ever Somber,Dälek,Hip-Hop,0.37663739919662476,False
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,harmonic,2,042044,NanowaR,NanowaR Of Steel,Rock,0.3632214665412903,False
+P0109,genre_plus_energy_high,genre:Pop|energy:high,High-energy music in the Pop style.,harmonic,3,046855,Turkey Time,Monk Turner,Pop,0.3550502061843872,True
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,harmonic,1,046855,Turkey Time,Monk Turner,Pop,0.47564852237701416,False
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,harmonic,2,115761,Roland Garros 2048,Zoliborz,Rock,0.4678184986114502,True
+P0112,genre_plus_energy_high,genre:Rock|energy:high,High-energy music in the Rock style.,harmonic,3,071371,Good Times,Black Bones,Rock,0.4467054605484009,True
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",harmonic,1,000193,Here With You,Ed Askew,Folk,0.4836038053035736,True
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",harmonic,2,044805,Start Again,Monk Turner + Fascinoma,Pop,0.48100680112838745,False
+P0115,valence_low,valence:low,"A song with a subdued, negative mood.",harmonic,3,029037,raw instrumental pt.1,Digi G'Alessio,Electronic,0.47120240330696106,False
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,harmonic,1,059876,Lovedropper,Boy Friend,Rock,0.5398765206336975,False
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,harmonic,2,122633,Inside,A Ninja Slob Drew Me,Instrumental,0.5277403593063354,False
+P0118,genre_plus_valence_low,genre:Electronic|valence:low,Melancholy music in the Electronic style.,harmonic,3,026008,Planetary Picknick,Comfort Fit,Hip-Hop,0.5250596404075623,False
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,harmonic,1,001193,Wooly Mammoth's Absence,Mount Eerie,Folk,0.47386372089385986,False
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,harmonic,2,087189,Vegetable Gardeners,Eric & Magill,Pop,0.461850106716156,False
+P0121,genre_plus_valence_low,genre:Folk|valence:low,Melancholy music in the Folk style.,harmonic,3,048488,Mito Bekriyo,Gogofski,International,0.46142953634262085,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,harmonic,1,001193,Wooly Mammoth's Absence,Mount Eerie,Folk,0.4942573010921478,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,harmonic,2,012488,Moon Perfume,Big Blood,Folk,0.4782150387763977,False
+P0124,genre_plus_valence_low,genre:Instrumental|valence:low,Melancholy music in the Instrumental style.,harmonic,3,010388,Night Lighter,Big Blood,Folk,0.4640360176563263,False
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,harmonic,1,059876,Lovedropper,Boy Friend,Rock,0.45426928997039795,False
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,harmonic,2,033216,Noi Doi (Silent Strike Remix),Alexandrina,Electronic,0.4494507312774658,False
+P0127,genre_plus_valence_low,genre:Pop|valence:low,Melancholy music in the Pop style.,harmonic,3,048015,The Ocean,Spy Over There,Rock,0.4446936845779419,False
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,harmonic,1,123821,...E Você Espera Por Tanto Tempo Que Já Não Lembra Mais o Porquê,E A Terra Nunca Me Pareceu Tão Distante,Rock,0.5086938738822937,True
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,harmonic,2,045515,Broken boiler,Plusplus,Folk,0.507832407951355,False
+P0130,genre_plus_valence_low,genre:Rock|valence:low,Melancholy music in the Rock style.,harmonic,3,041962,Living Tribunal,Ga'an,Rock,0.48180660605430603,True
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",harmonic,1,044805,Start Again,Monk Turner + Fascinoma,Pop,0.5024117231369019,False
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",harmonic,2,036643,Desperate Den of Snakes,Amil Byleckie,Pop,0.4596059024333954,False
+P0133,valence_high,valence:high,"A song with a bright, positive mood.",harmonic,3,048808,Local Boogie,Oblivian Substanshall,Folk,0.4422195553779602,True
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",harmonic,1,123002,You Are Truth,Anima,Electronic,0.44434839487075806,False
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",harmonic,2,122999,Overlooking Eternity,Anima,Electronic,0.43802475929260254,False
+P0136,genre_plus_valence_high,genre:Electronic|valence:high,"Bright, cheerful music in the Electronic style.",harmonic,3,036618,the deceptive time machine,Amil Byleckie,Pop,0.43753355741500854,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",harmonic,1,038775,"Kesh Jig, Leitrim Fancy",Sláinte,International,0.547687828540802,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",harmonic,2,038781,"Denis Murphy's, John Ryan's",Sláinte,International,0.5427504777908325,False
+P0139,genre_plus_valence_high,genre:Folk|valence:high,"Bright, cheerful music in the Folk style.",harmonic,3,038778,"Gander in the Pratie Hole, Morrison's Jig, Drowsy Maggie",Sláinte,International,0.5196124315261841,False
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",harmonic,1,026034,Dro Please,Cvees,Hip-Hop,0.4333925247192383,False
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",harmonic,2,000002,Food,AWOL,Hip-Hop,0.4280642569065094,False
+P0142,genre_plus_valence_high,genre:Hip-Hop|valence:high,"Bright, cheerful music in the Hip-Hop style.",harmonic,3,075389,City of Champions,Kellee Maize,Hip-Hop,0.41488945484161377,False
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",harmonic,1,038399,"O Pastor, a Droga e as Visões",Stealing Orchestra,Folk,0.4379623532295227,False
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",harmonic,2,001686,Rufiji,The Sounds of Taraab,International,0.4076065421104431,False
+P0145,genre_plus_valence_high,genre:International|valence:high,"Bright, cheerful music in the International style.",harmonic,3,038781,"Denis Murphy's, John Ryan's",Sláinte,International,0.4044003486633301,True
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",harmonic,1,042044,NanowaR,NanowaR Of Steel,Rock,0.3889458179473877,False
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",harmonic,2,035537,Indian Summer,Lorenzo's Music,Rock,0.3591345548629761,False
+P0148,genre_plus_valence_high,genre:Pop|valence:high,"Bright, cheerful music in the Pop style.",harmonic,3,046855,Turkey Time,Monk Turner,Pop,0.35343825817108154,True
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",harmonic,1,001924,Calling For You,The Twin Atlas,Folk,0.4408048987388611,False
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",harmonic,2,046855,Turkey Time,Monk Turner,Pop,0.4203065037727356,False
+P0151,genre_plus_valence_high,genre:Rock|valence:high,"Bright, cheerful music in the Rock style.",harmonic,3,086680,Rear View Window,Krowne,Hip-Hop,0.3944544196128845,False
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,harmonic,1,040843,Sunshine,Fancy Mike,Electronic,0.464011549949646,True
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,harmonic,2,042373,Mell's Parade,Broke For Free,Electronic,0.45119595527648926,True
+P0154,acousticness_low,acousticness:low,An electronic-sounding track with low acousticness.,harmonic,3,045149,Magyar Skweeast,Nisiru,Electronic,0.4381324052810669,False
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,harmonic,1,122626,Cosmic Sound Waves Rule,A Ninja Slob Drew Me,Instrumental,0.4769113063812256,False
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,harmonic,2,055718,Kopeika,et_,Rock,0.4722760319709778,False
+P0157,genre_plus_acousticness_low,genre:Electronic|acousticness:low,Music in the Electronic style with little acoustic character.,harmonic,3,122631,Miu,A Ninja Slob Drew Me,Instrumental,0.44700127840042114,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,harmonic,1,020469,La nascita del tragicomico HipHop dallo spirito degli speaker,ZONA MC,Hip-Hop,0.4287072420120239,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,harmonic,2,006607,The World,Height With Friends,Hip-Hop,0.4067274332046509,False
+P0160,genre_plus_acousticness_low,genre:Hip-Hop|acousticness:low,Music in the Hip-Hop style with little acoustic character.,harmonic,3,026016,She Knows Me Now (re-edit),Comfort Fit,Hip-Hop,0.4038658142089844,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,harmonic,1,033446,Mad About You,Yair Yona,Folk,0.459266722202301,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,harmonic,2,019707,Inside the Rain,Steffen Basho-Junghans,Folk,0.3986842930316925,False
+P0163,genre_plus_acousticness_low,genre:Pop|acousticness:low,Music in the Pop style with little acoustic character.,harmonic,3,003911,Dust Devils,Michael Chapman,Folk,0.39502376317977905,False
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,harmonic,1,033446,Mad About You,Yair Yona,Folk,0.5444447994232178,False
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,harmonic,2,004069,Tune on Karen Dalton's Guitar,Peter Walker,Folk,0.5009741187095642,False
+P0166,genre_plus_acousticness_low,genre:Rock|acousticness:low,Music in the Rock style with little acoustic character.,harmonic,3,051333,Afternoon Tea,Boca Chica,Folk,0.49454694986343384,False
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,harmonic,1,045149,Magyar Skweeast,Nisiru,Electronic,0.4969426989555359,False
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,harmonic,2,051333,Afternoon Tea,Boca Chica,Folk,0.4860613942146301,False
+P0169,acousticness_high,acousticness:high,An acoustic-sounding track.,harmonic,3,045515,Broken boiler,Plusplus,Folk,0.4855159521102905,False
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,harmonic,1,012514,Indang Pariman,Big Blood,Folk,0.5616130828857422,True
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,harmonic,2,006360,Sabah Sabah Seyredelim Yaliyi,Orkestra Keyif,International,0.5268478393554688,False
+P0172,genre_plus_acousticness_high,genre:Folk|acousticness:high,Acoustic-sounding music in the Folk style.,harmonic,3,017637,Bamba Bojang,Jalikebba Kuyateh and the Toubabs,International,0.5204179286956787,False
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,harmonic,1,036333,Wedding,Delgarma,Folk,0.5380762219429016,False
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,harmonic,2,012488,Moon Perfume,Big Blood,Folk,0.5352168083190918,False
+P0175,genre_plus_acousticness_high,genre:Instrumental|acousticness:high,Acoustic-sounding music in the Instrumental style.,harmonic,3,054061,Kottke and the Orchids,Yair Yona,Folk,0.5334957242012024,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,harmonic,1,036333,Wedding,Delgarma,Folk,0.5471229553222656,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,harmonic,2,001193,Wooly Mammoth's Absence,Mount Eerie,Folk,0.5410380363464355,False
+P0178,genre_plus_acousticness_high,genre:International|acousticness:high,Acoustic-sounding music in the International style.,harmonic,3,045521,Rivers,Plusplus,Folk,0.5361874103546143,False
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,harmonic,1,105715,Neighbors,Sam Moss,Folk,0.4747062921524048,False
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,harmonic,2,013927,Deep River Blues,Janet Bean,Folk,0.47028106451034546,False
+P0181,genre_plus_acousticness_high,genre:Pop|acousticness:high,Acoustic-sounding music in the Pop style.,harmonic,3,120178,Fix This,Hope For Agoldensummer,Folk,0.4600805640220642,False
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,harmonic,1,011791,"The Cuchifritos Groove Instrumental     {Wildabeast, 6th Sense, Jelani}",6th Sense,Hip-Hop,0.5459693670272827,False
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,harmonic,2,117884,Green Skull,Connections,Rock,0.5158023834228516,True
+P0184,instrumentalness_low,instrumentalness:low,A vocal-led song rather than an instrumental piece.,harmonic,3,020362,Narwhal,Ergo Phizmiz,Instrumental,0.5100483894348145,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,harmonic,1,006459,Ma Alli Wu Ultillu,Zikrayat,International,0.5892254114151001,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,harmonic,2,006367,"Manowe, Mahaba Wa Takanini, Mapenz",The Sounds of Taraab,International,0.5772285461425781,False
+P0187,genre_plus_instrumentalness_low,genre:Folk|instrumentalness:low,Vocal-led music in the Folk style.,harmonic,3,006363,track 02,Scott Wilson & Efendi,International,0.5583844780921936,False
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,harmonic,1,026016,She Knows Me Now (re-edit),Comfort Fit,Hip-Hop,0.5363527536392212,True
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,harmonic,2,011917,court metrage,WatFatMan,Hip-Hop,0.4929223656654358,False
+P0190,genre_plus_instrumentalness_low,genre:Hip-Hop|instrumentalness:low,Vocal-led music in the Hip-Hop style.,harmonic,3,026036,Spread Love to Ya,Cvees,Hip-Hop,0.48630523681640625,True
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,harmonic,1,011933,Tell Me What I Want,Isolated Atoms,Rock,0.4478299617767334,False
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,harmonic,2,123427,Don't Wanna Lose,Ex Hex,Rock,0.42166849970817566,False
+P0193,genre_plus_instrumentalness_low,genre:Pop|instrumentalness:low,Vocal-led music in the Pop style.,harmonic,3,053807,Dull Light,Sex Church,Rock,0.4200988709926605,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,harmonic,1,088856,Nincompoop,Josh Woodward,Folk,0.5015771389007568,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,harmonic,2,011933,Tell Me What I Want,Isolated Atoms,Rock,0.4767985939979553,False
+P0196,genre_plus_instrumentalness_low,genre:Rock|instrumentalness:low,Vocal-led music in the Rock style.,harmonic,3,046855,Turkey Time,Monk Turner,Pop,0.47258442640304565,False
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,harmonic,1,045515,Broken boiler,Plusplus,Folk,0.4963880777359009,False
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,harmonic,2,037731,Limerick,Bardo Pond,Rock,0.4878847002983093,True
+P0199,instrumentalness_high,instrumentalness:high,An instrumental music track with no prominent vocals.,harmonic,3,055718,Kopeika,et_,Rock,0.46924686431884766,False
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,harmonic,1,115339,Whiteout,Little Glass Men,Electronic,0.49749231338500977,False
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,harmonic,2,046157,over and under,Antiphon,Electronic,0.4820398688316345,True
+P0202,genre_plus_instrumentalness_high,genre:Electronic|instrumentalness:high,Instrumental music in the Electronic style.,harmonic,3,040843,Sunshine,Fancy Mike,Electronic,0.4723661541938782,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,harmonic,1,006459,Ma Alli Wu Ultillu,Zikrayat,International,0.569495677947998,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,harmonic,2,006363,track 02,Scott Wilson & Efendi,International,0.5619505643844604,False
+P0205,genre_plus_instrumentalness_high,genre:Folk|instrumentalness:high,Instrumental music in the Folk style.,harmonic,3,017632,N' Latéla,Jalikebba Kuyateh and the Toubabs,International,0.5467469096183777,False
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,harmonic,1,006607,The World,Height With Friends,Hip-Hop,0.4502805471420288,False
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,harmonic,2,020469,La nascita del tragicomico HipHop dallo spirito degli speaker,ZONA MC,Hip-Hop,0.4479772448539734,False
+P0208,genre_plus_instrumentalness_high,genre:Hip-Hop|instrumentalness:high,Instrumental music in the Hip-Hop style.,harmonic,3,098613,Listen To The Old Man,KINGS OF THE CITY,Hip-Hop,0.4360661506652832,False
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,harmonic,1,017632,N' Latéla,Jalikebba Kuyateh and the Toubabs,International,0.519068717956543,False
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,harmonic,2,001686,Rufiji,The Sounds of Taraab,International,0.5122710466384888,False
+P0211,genre_plus_instrumentalness_high,genre:International|instrumentalness:high,Instrumental music in the International style.,harmonic,3,098669,Bir Dimrt,Scott Wilson & Efendi,International,0.5019151568412781,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,harmonic,1,046855,Turkey Time,Monk Turner,Pop,0.44971609115600586,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,harmonic,2,035543,It Could Be You,Lorenzo's Music,Rock,0.4230918288230896,False
+P0214,genre_plus_instrumentalness_high,genre:Rock|instrumentalness:high,Instrumental music in the Rock style.,harmonic,3,028802,Eating Babies,Grave Babies,Pop,0.41815540194511414,False
